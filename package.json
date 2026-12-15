@@ -50,7 +50,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.5.15",
     "@commitlint/config-conventional": "^21.3.0",
-    "@cspell/dict-ru_ru": "^2.3.4",
+    "@cspell/dict-ru_ru": "^2.3.6",
     "@types/bun": "catalog:tooling",
     "@types/node": "catalog:tooling",
     "lefthook": "^2.3.3",

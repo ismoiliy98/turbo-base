@@ -7,7 +7,7 @@
       "devDependencies": {
         "@biomejs/biome": "^2.5.15",
         "@commitlint/config-conventional": "^21.3.0",
-        "@cspell/dict-ru_ru": "^2.3.4",
+        "@cspell/dict-ru_ru": "^2.3.6",
         "@types/bun": "catalog:tooling",
         "@types/node": "catalog:tooling",
         "lefthook": "^2.3.3",
@@ -238,7 +238,7 @@
 
     "@conventional-changelog/template": ["@conventional-changelog/template@1.2.0", "", {}, "sha512-12qHxvlKjHmP0PQ+17EREgC7lWyLwbph1RKcZQZ7k7ZWGmrxfxC9gadHGfvzr0g0u8BhiBGg3tks93txodlyRQ=="],
 
-    "@cspell/dict-ru_ru": ["@cspell/dict-ru_ru@2.3.4", "", {}, "sha512-YN1zsXtTQq0hd68j5+vZAmmHrmnQpp3eqW1H+yqWAFB4oXPMhdFrWb8KtwRj014S/L9mHKZN5qF0eqQedPEy8g=="],
+    "@cspell/dict-ru_ru": ["@cspell/dict-ru_ru@2.3.6", "", {}, "sha512-hNk3Bm7pgg1B7k88lwiG5xHgapBwq6nxHCIj7UM2Ch0/X1q2N9asKcOZpDKNqj30rX8jLp6PI+eZPXpYCZZG8Q=="],
 
     "@dabh/diagnostics": ["@dabh/diagnostics@2.0.3", "", { "dependencies": { "colorspace": "1.1.x", "enabled": "2.0.x", "kuler": "^2.0.0" } }, "sha512-hrlQOIi7hAfzsMqlGSFyVucrx38O+j6wiGOf//H2ecvIEqYN4ADBSS2iLMh5UFyDunCNniUIPk/q3riFv45xRA=="],
 

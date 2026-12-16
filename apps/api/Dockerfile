@@ -36,7 +36,7 @@ RUN --mount=type=secret,id=TURBO_API \
 
 # ==============================================================================
 
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 WORKDIR /app
 ENV DO_NOT_TRACK='1' \
   NODE_ENV='production' \

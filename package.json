@@ -54,7 +54,7 @@
     "@types/bun": "catalog:tooling",
     "@types/node": "catalog:tooling",
     "lefthook": "^2.3.3",
-    "turbo": "^2.11.16",
+    "turbo": "^2.11.17",
     "typescript": "catalog:tooling"
   },
   "packageManager": "bun@1.4.5",

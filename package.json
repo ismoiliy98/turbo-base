@@ -57,9 +57,9 @@
     "turbo": "^2.11.17",
     "typescript": "catalog:tooling"
   },
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "engines": {
-    "bun": "1.4.5",
+    "bun": "1.5.0",
     "vscode": "^1.22.0"
   },
   "catalogs": {
@@ -70,7 +70,7 @@
       "react-dom": "^19.3.1"
     },
     "tooling": {
-      "@types/bun": "1.4.5",
+      "@types/bun": "1.5.0",
       "@types/node": "^26.6.12",
       "tailwindcss": "^3.4.19",
       "typescript": "^5.9.3",
